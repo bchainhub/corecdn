@@ -301,10 +301,11 @@ spawn_limited() {
 }
 
 wait_all() {
-	[[ -n "${pids+x}" ]] || pids=()
-	for pid in "${pids[@]}"; do
-		wait "$pid"
-	done
+	if [[ "${#pids[@]}" -gt 0 ]]; then
+		for pid in "${pids[@]}"; do
+			wait "$pid"
+		done
+	fi
 	pids=()
 }
 
