@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="taarat.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="0.73333333"
+     inkscape:cx="599.31818"
+     inkscape:cy="423.40909"
+     inkscape:window-width="2252"
+     inkscape:window-height="1186"
+     inkscape:window-x="1119"
+     inkscape:window-y="70"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" /><defs
+     id="defs1"><style
+       id="style1">.cls-1{fill:#1b183e}</style><clipPath
+       id="clip-path-1"><path
+         d="M0 0 L1024 0 L1024 1024 L0 1024 Z"
+         id="path1" /></clipPath><style
+       id="style1-6">.cls-1{fill:#1b1464}.cls-2{fill:#ffffff}</style><clipPath
+       id="clip-path-1-9"><path
+         d="M184.69 188.098 L838.914 188.098 L838.914 835.506 L184.69 835.506 Z"
+         id="path1-4" /></clipPath></defs><g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"><rect
+       x="0"
+       y="0"
+       width="1024"
+       height="1024"
+       class="cls-1"
+       id="rect1" /><path
+       d="M 402.764,188.098 184.69,403.9 V 835.506 H 293.727 V 295.999 h 405.86 c 16.721,0 30.288,13.428 30.288,29.973 V 538.778 H 402.764 l -109.037,107.9 H 729.875 V 835.506 H 838.914 V 248.043 c 0,-33.12 -27.108,-59.945 -60.577,-59.945 z"
+       class="cls-2"
+       id="path2" /></g></svg>
